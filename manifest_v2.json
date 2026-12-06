@@ -111,6 +111,16 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "RED GLOW",
+        "description": "RED GLOW — red glow face, dot digits\nSoft red-orange light with white dot digits, weekday, date and battery, AOD\nFeel free to follow me on Xiaohongshu (RedNote) @叫我Brin就好. I'll mainly update resources on the AstroBox platform\nPaid face resources will be updated later through the Afdian platform built into AstroBox\nCurrently supports Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6\nUpdate: added a REDMI Watch 6 version"
+      },
+      "ja": {
+        "name": "レッドグロー RED GLOW",
+        "description": "RED GLOW — 赤く光る文字盤、ドット数字\n赤橙色のやわらかな光と白い丸ドットの数字、曜日・日付とバッテリー、AOD\n小紅書（RedNote）で @叫我Brin就好 をフォローしてもらえると嬉しいです。リソースは主に AstroBox で更新していきます\n今後、有料文字盤のリソースは AstroBox に組み込まれた Afdian を通じて更新していきます\n現在 Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6 に対応しています\n更新：REDMI Watch 6 版を追加しました"
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
